@@ -1,5 +1,7 @@
 # DataGridPro stops propagation of every `dragenter`
 
+Reported in [mui/mui-x#24402](https://github.com/mui/mui-x/issues/24402).
+
 Minimal reproduction for a MUI X DataGridPro issue: column reordering calls `stopPropagation()` on every
 `dragenter` over a cell or column header, even when no column is being dragged
 (`handleDragEnter` in `useGridColumnReorder`). A `dragenter` listener on `window` in the bubble phase therefore
